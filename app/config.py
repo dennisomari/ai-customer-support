@@ -14,9 +14,10 @@ class Settings(BaseSettings):
     google_client_secret: SecretStr = SecretStr("")
     google_refresh_token: SecretStr = SecretStr("")
     database_url: SecretStr = SecretStr("")
-    anthropic_api_key: SecretStr = SecretStr("")
-    classifier_model: str = "anthropic:claude-haiku-5-5"
-    agent_model: str = "anthropic:claude-sonnet-5-5"
+    agentrouter_api_key: SecretStr = SecretStr("")
+    agentrouter_base_url: str = "https://agentrouter.org/v1"
+    classifier_model: str = "gpt-4o-mini"
+    agent_model: str = "gpt-4o"
     poll_interval_seconds: int = 60
     dashboard_username: str = "admin"
     dashboard_password: SecretStr = SecretStr("")
